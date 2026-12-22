@@ -1,0 +1,1 @@
+console.log('Hello, World! This is a script running in the GitHub Actions environment.');
